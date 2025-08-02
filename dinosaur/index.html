@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>juego del dinosaurio</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <div class="game container" id="game container">
+        <div class="instructions">
+              presiona ESPACIO o CLICK para iniciar el juego
+        </div>
+        <div class="score" id="score">
+            HI 0000 0000
+        </div>
+         <div class="ground"></div>
+         <div class="dino" id="dino">
+            <div class="body"></div>
+            <div class="head"></div>
+            <div class="eye"></div>
+         </div>
+         <div class="cactus"></div>
+         <div class="cactus-small"></div>
+         <div class="game-over">
+            <h2>juego terminado!</h2>
+            <p>tu puntuacion fue: <span id="Final score">0</span></p>
+            <button onclick="restartgames()">Reiniciar juego</button>
+         </div>
+
+    </div>
+</body>
+</html>
